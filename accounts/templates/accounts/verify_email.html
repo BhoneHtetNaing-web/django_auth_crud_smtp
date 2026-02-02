@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block title %}EMAIL VERIFIED ✉️{% endblock %}
+
+{% block content %}
+<div class="min-h-screen flex items-center justify-center text-center">
+    <div class="bg-gray-900 p-12 rounded-2xl max-w-md">
+        <h3 class="text-3xl font-bold mb-4 text-green-400">
+            EMAIL VERIFIED SUCCESSFULLY! 🎉
+        </h3>
+
+        <p class="text-gray-400 mb-8">
+            YOUR ACCOUNT IS NOW ACTIVE. YOU CAN NOW LOG IN AND START USING OUR SERVICES.
+        </p>
+
+        <a href="{% url 'login' %}" class="inline-block bg-indigo-600 hover:bg-indigo-700 px-8 py-3 rounded-lg">
+            GO TO LOGIN
+        </a>
+    </div>
+</div>
+{% endblock %}

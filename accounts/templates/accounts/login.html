@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block title %}LOGIN{% endblock %}
+
+{% block content %}
+<div class="min-h-screen flex items-center justify-center">
+    <form method="post" class="bg-gray-900 p-10 rounded-2xl w-full max-w-md">
+        {% csrf_token %}
+
+        <h3 class="text-3xl font-bold mb-6 text-center">WELCOME BACK ⚔️</h3>
+
+        <input name="username" placeholder="Username"
+        class="w-full mb-4 px-4 py-3 bg-gray-800 rounded-lg focus:inline-none">
+
+        <input name="password" type="password" placeholder="Password"
+        class="w-full mb-6 px-4 py-3 bg-gray-800 rounded-lg focus:outline-none">
+
+        <button class="w-full bg-indigo-600 hover:bg-indigo-700 py-3 rounded-lg font-semibold">
+            LOGIN
+        </button>
+
+        <p class="text-gray-400 text-sm mt-6 text-centers">
+            NO ACCOUNT?
+            <a href="{% url 'register' %}" class="text-indigo-400">REGISTER</a>
+        </p>
+
+        <p class="text-center mt-2">
+            <a href="{% url 'password_reset' %}" class="text-sm text-gray-500 hover:text-gray-300">
+                FORGOT PASSWORD?
+            </a>
+        </p>
+    </form>
+</div>
+{% endblock %}

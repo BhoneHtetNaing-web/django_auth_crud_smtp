@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block title %}WELCOME MY WORLD🚀🛰{% endblock %}
+
+{% block content %}
+<section class="min-h-screen flex items-center justify-center text-center px-6">
+    <div class="max-w-3xl">
+        <h2 class="text-5xl font-extrabold mb-6">
+            Build Faster With <span class="text-indigo-500">BURMESE-ENGINEER STACK</span>
+        </h2>
+
+        <p class="text-gray-400 text-lg mb-10">
+            DJANGO🔹AUTH🔹CRUD🔹SMTP🔹REAL WORLD DASHBOARD
+        </p>
+
+        <div class="flex justify-center gap-6">
+            <a href="{% url 'login' %}" class="px-8 py-4 bg-indigo-600 rounded-lg hover:bg-indigo-700">
+                LOGIN
+            </a>
+            <a href="{% url 'register' %}" class="px-8 py-4 border border=gray-600 rounded-lg hover:bg-gray-800">
+                GET STARTED
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}

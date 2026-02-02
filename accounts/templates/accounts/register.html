@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block title %}REGISTER{% endblock %}
+
+{% block content %}
+<div class="min-h-screen flex items-center justify-center">
+    <form method="post" class="bg-gray-900 p-10 rounded-2xl w-full max-w-md">
+        {% csrf_token %}
+
+        <h3 class="text-3xl font-bold mb-6 text-center">CREATE ACCOUNT</h3>
+
+        <input name="username" placeholder="Username"
+        class="w-full mb-4 px-4 py-3 bg-gray-800 rounded-lg">
+
+        <input name="email" placeholder="Email"
+        class="w-full mb-4 px-4 py-3 bg-gray-800 rounded-lg">
+
+        <input type="password" name="password" placeholder="Password"
+        class="w-full mb-6 px-4 py-3 bg-gray-800 rounded-lg">
+
+        <button class="w-full bg-indigo-600 hover:bg-indigo-700 py-3 rounded-lg font-semibold">
+            REGISTER
+        </button>
+
+        <p class="text-gray-400 text-sm mt-6 text-center">
+            ALREADY HAS AN ACCOUNT?
+            <a href="{% url 'login' %}" class="text-indigo-400">
+                LOGIN
+            </a>
+        </p>
+    </form>
+</div>
+{% endblock %}
